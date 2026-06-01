@@ -1,16 +1,13 @@
-## Hi there 👋
+# Kalyan Dhar
 
-<!--
-**kalyandhar84/kalyandhar84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Enterprise Architect | AI Innovator | Azure AI | OpenAI | MCP | Agentic AI
 
-Here are some ideas to get you started:
+18+ years building enterprise platforms across Manufacturing, Logistics, Telematics, Payments, and Cloud Transformation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focused on:
+- Enterprise AI Agents
+- Model Context Protocol (MCP)
+- Agent-to-Agent (A2A)
+- RAG Architectures
+- Azure AI & OpenAI
+- Manufacturing AI
